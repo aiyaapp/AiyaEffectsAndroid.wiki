@@ -6,6 +6,6 @@
 
 ## English Document
 
-* [Home Page](Home_en)
-* [Integration Document](Integration_en)
-* [Version History](History_en)
+* [Home Page](HomePage)
+* [Integration Document](IntegrationDocument)
+* [Version History](VersionHistory)
