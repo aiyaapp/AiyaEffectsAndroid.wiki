@@ -49,4 +49,4 @@ Android版AiyaEffectsSDK minSdkVersion为18，即Android4.3以上可用。
 - 邮箱: <liudawei@aiyaapp.com>
 - QQ讨论群: 建设中
 
-<a href="http://www.bbtexiao.com/"><img src="doc/logo.png" border="0" alt="宝宝特效" /></a>
+<a href="http://www.bbtexiao.com/"><img src="https://github.com/doggycoder/AiyaEffectsAndroid/raw/master/doc/logo.png" border="0" alt="宝宝特效" /></a>
