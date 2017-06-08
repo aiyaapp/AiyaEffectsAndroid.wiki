@@ -1,7 +1,7 @@
+# 宝宝特效 AiyaEffectsSDK Android 使用手册 
+
 <a href="http://www.bbtexiao.com/"><img src="https://github.com/doggycoder/AiyaEffectsAndroid/raw/master/doc/summarize1.jpg" border="0" alt="宝宝特效" /></a>
 <a href="http://www.bbtexiao.com/"><img src="https://github.com/doggycoder/AiyaEffectsAndroid/raw/master/doc/summarize2.jpg" border="0" alt="宝宝特效" /></a>
-
-# 宝宝特效 AiyaEffectsSDK Android 使用手册 
 
 [![](https://jitpack.io/v/aiyaapp/AiyaEffectsAndroid.svg)](https://jitpack.io/#aiyaapp/AiyaEffectsAndroid)
 
