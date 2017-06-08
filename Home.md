@@ -3,7 +3,7 @@
 
 # 宝宝特效 AiyaEffectsSDK Android 使用手册 
 
-See [English Document](readme_en.md)
+See [English Document](Home En)
 
 [![](https://jitpack.io/v/aiyaapp/AiyaEffectsAndroid.svg)](https://jitpack.io/#aiyaapp/AiyaEffectsAndroid)
 
