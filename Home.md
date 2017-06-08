@@ -33,7 +33,7 @@ Android版AiyaEffectsSDK minSdkVersion为18，即Android4.3以上可用。
 * 从[oschina下载](https://git.oschina.net/doggycoder/AiyaEffectsAndroid)，国内访问更快
 
 ## 5. 快速集成
-[快速集成](doc/integrated_ch.md)中提供了集成 Android版AiyaEffectsSDK 的方法
+[集成文档](集成文档)中提供了集成 Android版AiyaEffectsSDK 的方法
 
 ## 6. 自定义动态贴纸和动画特效
 制作动态贴纸和动画特效的教程还未正式开放，请直接[联系客服](http://www.bbtexiao.com/site/about)获取制作教程和大量炫酷特效
