@@ -3,8 +3,6 @@
 
 # AiyaEffectsSDK Android User's Guide 
 
-See [Chinese Document](Home)
-
 [![](https://jitpack.io/v/aiyaapp/AiyaEffectsAndroid.svg)](https://jitpack.io/#aiyaapp/AiyaEffectsAndroid)
 
 ## 1. Summary
