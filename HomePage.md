@@ -9,7 +9,7 @@
 AiyaEffectsSDK is a high-performance rendering solution about dynamic stickers and animation effects which based on the independent research and development of face recognition module and it can be used to Android/iOS , two platforms.
 
 ### 1.1 Version Info
-**Current Version：AiyaEffects SDK V3.0.0** [Version History](VersionHistory)
+**Current Version：AiyaEffects SDK V3.1.0** [Version History](VersionHistory)
 
 ### 1.2 Integration Examples
 * [AiyaEffectsSDK with KSVC Demo](https://github.com/aiyaapp/AiyaEffectsWithKSVCAndroid)

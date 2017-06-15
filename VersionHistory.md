@@ -1,5 +1,13 @@
 
-## Current Version V3.0.0
+## Current Version V3.1.0
+
+## AiyaEffects SDK V3.1.0
+>
+**update**
+- optimize render effect
+- optimize rendering process to reduce CPU consumption
+- remove unwanted parameters on initialization
+- add beauty solution
 
 ## AiyaEffects SDK V3.0.0
 >

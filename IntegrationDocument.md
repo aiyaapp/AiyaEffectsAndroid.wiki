@@ -66,7 +66,7 @@ Using AiyaEffectsSDK needs to add the following permissions on the app module:
 other permissions depend on the app's requirement.Requesting permissions at run time is required by Android6.0+. More details reference to Android Developer Official Website. 
 
 ### 4. Initialization
-Invoking `AiyaEffects.getInstance().init(final Context context, final String configPath,final String appKey)` to initialize AiyaEffectsSDK. The first parameter is  the Context of the app. The second parameter is the path to save the cache of config file.The third parameter is the appKey of the application.
+Invoking `AiyaEffects.getInstance().init(final Context context,final String appKey)` to initialize AiyaEffectsSDK. The first parameter is  the Context of the app. The second parameter is the appKey of the application.
 In the initialization processing,AiyaEffectsSDK will carry out authentication.If authentication failed,AiyaEffectsSDK won't run normally.So,register a observer for the AiyaEffectsSDK before initialization is needed.Example code:
 ```java
  final ActionObserver observer=new ActionObserver() {
@@ -90,8 +90,7 @@ In the initialization processing,AiyaEffectsSDK will carry out authentication.If
       }
   };
   AiyaEffects.getInstance().registerObserver(observer);
-  AiyaEffects.getInstance().init(LoadActivity.this,getExternalFilesDir(null)
-      .getAbsolutePath()+"/config","");
+  AiyaEffects.getInstance().init(LoadActivity.this,"Your AppKey");
 ```
 The common state is as follows :
 - INIT_SUCCESS initialize success
