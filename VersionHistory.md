@@ -1,5 +1,12 @@
 
-## Current Version V3.1.0
+## Current Version V3.2.0
+
+## AiyaEffects SDK V3.2.0
+>
+**update**
+- add ox-eye and thin-face function
+- add beauty solution
+- allows users to acquire facial feature points data 
 
 ## AiyaEffects SDK V3.1.0
 >
