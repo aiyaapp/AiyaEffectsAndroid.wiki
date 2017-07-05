@@ -197,7 +197,7 @@ private class SampleRender implements Renderer{
 }
 ```
 
--  2.Add The Instance of Renderer To The Controller
+- 2.Add The Instance of Renderer To The Controller
 ```java
 mRenderer=new SampleRender();
 controller.setRenderer(mRenderer)
@@ -305,6 +305,40 @@ public void addFilter(AFilter filter,boolean isBeforeProcess);
 ```
 The second parameter is according to demand.
 
+3.  Built-In Beauty Filters
+Using AiyaEffectsSDK to render can use AiyaEffectsSDK build-in filters：
+```java
+/** 
+* type is one of
+* BEAUTY_TYPE_NORMAL,BEAUTY_TYPE_SUPER,BEAUTY_TYPE_SNAKE,BEAUTY_TYPE_MASK,BEAUTY_TYPE_SUPER2P,BEAUTY_TYPE_DXLB,BEAUTY_TYPE_B612,BEAUTY_TYPE_FACECUT
+**/
+AiyaEffects.getInstance().set(ISdkManager.SET_BEAUTY_TYPE,type);
+//level is between 0 and 6, zero means not use beauty filter.
+AiyaEffects.getInstance().set(ISdkManager.SET_BEAUTY_LEVEL,level);
+```
+
+4. Oxeye And Thin-Face
+v3.2.0 and later provide oxeye and thin-face function：
+```java
+//level is between 0 and 100
+AiyaEffects.getInstance().set(ISdkManager.SET_OXEYE,level);
+AiyaEffects.getInstance().set(ISdkManager.SET_THIN_FACE,level);
+```
+
+5. Get The Data of Facial Feature Points
+v3.2.0 and later，users can get the data of facial feature points by using track method. Specific use can refer to AiyaEffectFilter：
+```java
+/**
+* Set up asynchronous callback for face feature points 
+**/
+public void setTrackCallback(TrackCallback callback);
+/**
+* @param trackData rgba data for image
+* @param info Facial feature points data，69 feature points, Two float represents a feature point
+* @param fill in 0 or 1 ,useless now.
+**/
+public void track(final byte[] trackData, final float[] info, final int trackIndex)
+```
 
 ## Matters Need Attention
 1. Avoid to do time-consuming work in the FrameCallback in order to avoid blocking the thread of renderer
