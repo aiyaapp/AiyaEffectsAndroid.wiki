@@ -1,6 +1,6 @@
 ---
 
-[![](https://jitpack.io/v/aiyaapp/AiyaEffectsAndroid.svg)](https://jitpack.io/#aiyaapp/AiyaEffectsAndroid)
+[![](https://jitpack.io/v/aiyaapp/AiyaEffectsAndroid.svg)](https://jitpack.io/#aiyaapp/AiyaEffectsAndroid)[![Download](https://api.bintray.com/packages/doggycoder/maven/AiyaEffectsSDK/images/download.svg)](https://bintray.com/doggycoder/maven/AiyaEffectsSDK/_latestVersion)
 
 [IOS AiyaEffectsSDK](https://github.com/aiyaapp/AiyaEffectsIOS)
 
@@ -13,13 +13,11 @@
 [IOS AiyaEffectsSDK With ZegoLive Demo](https://github.com/aiyaapp/AiyaEffectsWithZegoIOS)
 
 # 1. Version Info
-**current version:AiyaEffects SDK V3.0.0** 	[version history](VersionHistory)
+**current version:AiyaEffects SDK V3.3.0** 	[version history](VersionHistory)
 
 **update**
-- fix some bug
-- package effect resource files
-- optimize face recognition algorithm
-- add more effects
+- reduce model size
+- enhancing the efficiency of face detection
 
 # 2. Runtime Environment
 AiyaEffectsSDK minSdkVersion 18(Android4.3+).
@@ -36,7 +34,7 @@ AiyaEffectsSDK can be used to camera/picture processing/live telecast and so on.
 For the user to integrate AiyaEffectsSDK functions quickly,AiyaEffectsSDK has provided CameraView and AiyaController. The CameraView has used Camera1API with GLSurfaceView to provide camera preview function.And the AiyaController only focuses on the treatment of image stream. Using AiyaController can also implemente the function of CameraView quickly.
 ## Use CameraView To Integrate
 ### 1.Import Module
-Using AiyaEffectsSDK needs to import AiyaEffectsSDK module, And then add the dependence on the project which needs to use AiyaEffectsSDK. AiyaEffectsSDK has been added to jitpack repertory. So ,User can also use jitpack repertory to integrate AiyaEffectsSDK.Using jitpack repertory to integrate AiyaEffectsSDK,user needs to add jitpack support in the settings.gradle:
+Using AiyaEffectsSDK needs to import AiyaEffectsSDK module, And then add the dependence on the project which needs to use AiyaEffectsSDK. AiyaEffectsSDK has been added to jitpack repertory and jcenter repertory. So ,User can also use jitpack repertory to integrate AiyaEffectsSDK.Using jitpack repertory to integrate AiyaEffectsSDK,user needs to add jitpack support in the settings.gradle:
 ```gradle
 allprojects {
     repositories {
@@ -47,7 +45,11 @@ allprojects {
 ```
 And then add the dependence about AiyaEffectsSDK in the build.gradle on the project:
 ```gradle
-compile 'com.github.aiyaapp:AiyaEffectsAndroid:v3.0.0'
+compile 'com.github.aiyaapp:AiyaEffectsAndroid:v3.3.0'
+```
+Using jcenter to integrate AiyaEffectsSDK, AiyaEffectsSDK can be directly added to rely on:
+```gradle
+compile 'com.aiyaapp.aiya:AiyaEffectsSDK:v3.3.0'
 ```
 
 ### 2. Register AppId And Get AppKey

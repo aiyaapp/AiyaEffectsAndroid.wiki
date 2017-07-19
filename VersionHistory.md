@@ -1,5 +1,11 @@
 
-## Current Version V3.2.0
+## Current Version V3.3.0
+
+## AiyaEffects SDK V3.3.0
+>
+**update**
+- reduce model size
+- enhancing the efficiency of face detection
 
 ## AiyaEffects SDK V3.2.0
 >
