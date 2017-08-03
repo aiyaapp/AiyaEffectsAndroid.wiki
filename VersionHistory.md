@@ -1,5 +1,11 @@
 
-## Current Version V3.3.0
+## Current Version V3.4.0
+
+## AiyaEffects SDK V3.4.0
+>
+**update**
+- improve the jitter problem, especially in the face of large angle case
+- fixed the problem of special deformation 
 
 ## AiyaEffects SDK V3.3.0
 >
