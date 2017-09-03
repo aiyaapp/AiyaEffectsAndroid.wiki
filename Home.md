@@ -6,10 +6,10 @@
 [![](https://jitpack.io/v/aiyaapp/AiyaEffectsAndroid.svg)](https://jitpack.io/#aiyaapp/AiyaEffectsAndroid) [![Download](https://api.bintray.com/packages/doggycoder/maven/AiyaEffectsSDK/images/download.svg)](https://bintray.com/doggycoder/maven/AiyaEffectsSDK/_latestVersion)
 
 ## 1. 概述
-宝宝特效 AiyaEffectsSDK 涵盖Android、iOS两个平台，基于自主研发的人脸识别模块，作为一款动态贴纸和动画特效高效渲染的解决方案
+宝宝特效 AiyaEffectsSDK 涵盖Android、iOS两个平台，基于自主研发的人脸识别模块，作为一款动态贴纸和动画特效高效渲染的解决方案。
 
 ### 1.1 版本信息
-**当前版本：AiyaEffects SDK V3.3.0** [查看历史版本](历史版本)
+**当前版本：AiyaEffects SDK V3.4.0** [查看历史版本](历史版本)
 
 ### 1.2 集成示例
 * [集成到金山云的示例](https://github.com/aiyaapp/AiyaEffectsWithKSVCAndroid)
@@ -22,6 +22,7 @@
 - [x] 支持自定义动态贴纸
 - [x] 支持自定义动画特效
 - [x] 支持美颜
+- [x] 支持短视频特效 （参考抖音特效）
 
 ## 3. 运行环境
 Android版AiyaEffectsSDK minSdkVersion为18，即Android4.3以上可用。
