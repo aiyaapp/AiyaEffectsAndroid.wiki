@@ -49,3 +49,8 @@ Android版AiyaEffectsSDK minSdkVersion为18，即Android4.3以上可用。
 - QQ讨论群: 650242833
 
 <a href="http://www.bbtexiao.com/"><img src="https://github.com/doggycoder/AiyaEffectsAndroid/raw/master/doc/logo.png" border="0" alt="宝宝特效" /></a>
+
+## 9. 更多项目
+* 抖音式短视频特效SDK
+
+<a href="http://www.bbtexiao.com/txshow.html"><img src="https://github.com/aiyaapp/AiyaEffectsIOS/blob/91fef92956310bb719c068f89bfc84f8b3dd2ca6/doc/shortVideo.jpg?raw=true" border="0" alt="宝宝特效" /></a>
