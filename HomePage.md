@@ -53,4 +53,4 @@ The document of user-defined stickers and animations is not officially opened ye
 ## 9. More Project
 * ShortVideoSDK just like douyin
 
-<a href="http://www.bbtexiao.com/txshow.html"><img src="doc/shortVideo.jpg" border="0" alt="宝宝特效" /></a>
+<a href="http://www.bbtexiao.com/txshow.html"><img src="https://github.com/aiyaapp/AiyaEffectsIOS/blob/91fef92956310bb719c068f89bfc84f8b3dd2ca6/doc/shortVideo.jpg?raw=true" border="0" alt="宝宝特效" /></a>
