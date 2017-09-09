@@ -33,7 +33,7 @@ There are two ways to get out sdk:
 * [Download from oschina](https://git.oschina.net/doggycoder/AiyaEffectsAndroid)
 
 ## 5. Rapid Integration
-Plese refer to our [rapid integration document](IntegrationDocument)
+Please refer to our [rapid integration document](IntegrationDocument)
 
 ## 6. User-Defined Stickers And Animations
 The document of user-defined stickers and animations is not officially opened yet.If you need to design stickers/animations by youself,please [contact us](http://www.bbtexiao.com/site/about) to get the document.
