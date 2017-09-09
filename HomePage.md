@@ -49,3 +49,8 @@ The document of user-defined stickers and animations is not officially opened ye
 - QQ:650242833
 
 <a href="http://www.bbtexiao.com/"><img src="https://github.com/doggycoder/AiyaEffectsAndroid/raw/master/doc/logo.png" border="0" alt="AiyaEffectsSDK" /></a>
+
+## 9. More Project
+* ShortVideoSDK just like douyin
+
+<a href="http://www.bbtexiao.com/txshow.html"><img src="doc/shortVideo.jpg" border="0" alt="宝宝特效" /></a>
