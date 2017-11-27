@@ -2,14 +2,16 @@
 <a href="http://www.bbtexiao.com/"><img src="https://github.com/doggycoder/AiyaEffectsAndroid/raw/master/doc/summarize2.jpg" border="0" alt="宝宝特效" /></a>
 
 # 宝宝特效 AiyaEffectsSDK Android 使用手册 
+
 <table align="center" >
-<tr><td>核心库</td><td>礼物特效库</td><td>美颜库</td><td>人脸追踪库</td><td>短视频特效库</td></tr>
-<tr><td><a href='https://bintray.com/aiyaapp/sdk/AyCore/_latestVersion'><img src='https://api.bintray.com/packages/aiyaapp/sdk/AyCore/images/download.svg'></a></td>
-<td><a href='https://bintray.com/aiyaapp/sdk/AyGift/_latestVersion'><img src='https://api.bintray.com/packages/aiyaapp/sdk/AyGift/images/download.svg'></a></td>
-<td><a href='https://bintray.com/aiyaapp/sdk/AyBeauty/_latestVersion'><img src='https://api.bintray.com/packages/aiyaapp/sdk/AyBeauty/images/download.svg'></a></td>
-<td><a href='https://bintray.com/aiyaapp/sdk/AyTrack/_latestVersion'><img src='https://api.bintray.com/packages/aiyaapp/sdk/AyTrack/images/download.svg'></a></td>
-<td><a href='https://bintray.com/aiyaapp/sdk/AyShortVideo/_latestVersion'><img src='https://api.bintray.com/packages/aiyaapp/sdk/AyShortVideo/images/download.svg'></a></td>
+<tr>
+<th>库名</th><th>链接</th>
 </tr>
+<tr><td>核心库</td><td><a href='https://bintray.com/aiyaapp/sdk/AyCore/_latestVersion'><img src='https://api.bintray.com/packages/aiyaapp/sdk/AyCore/images/download.svg'></a></td></tr>
+<tr><td>礼物特效库</td><td><a href='https://bintray.com/aiyaapp/sdk/AyGift/_latestVersion'><img src='https://api.bintray.com/packages/aiyaapp/sdk/AyGift/images/download.svg'></a></td></tr>
+<tr><td>美颜库</td><td><a href='https://bintray.com/aiyaapp/sdk/AyBeauty/_latestVersion'><img src='https://api.bintray.com/packages/aiyaapp/sdk/AyBeauty/images/download.svg'></a></td></tr>
+<tr><td>人脸追踪库</td><td><a href='https://bintray.com/aiyaapp/sdk/AyTrack/_latestVersion'><img src='https://api.bintray.com/packages/aiyaapp/sdk/AyTrack/images/download.svg'></a></td></tr>
+<tr><td>短视频特效库</td><td><a href='https://bintray.com/aiyaapp/sdk/AyShortVideo/_latestVersion'><img src='https://api.bintray.com/packages/aiyaapp/sdk/AyShortVideo/images/download.svg'></a></td></tr>
 </table>
 
 ## 1. 概述
