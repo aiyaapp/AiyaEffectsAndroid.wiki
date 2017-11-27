@@ -3,7 +3,7 @@
 
 # AiyaEffectsSDK Android User's Guide 
 
-[![Core](https://api.bintray.com/packages/aiyaapp/sdk/AyCore/images/download.svg) ](https://bintray.com/aiyaapp/sdk/AyCore/_latestVersion)[![Gift](https://api.bintray.com/packages/aiyaapp/sdk/AyGift/images/download.svg) ](https://bintray.com/aiyaapp/sdk/AyGift/_latestVersion)[![Beauty](https://api.bintray.com/packages/aiyaapp/sdk/AyBeauty/images/download.svg) ](https://bintray.com/aiyaapp/sdk/AyBeauty/_latestVersion)[![Track](https://api.bintray.com/packages/aiyaapp/sdk/AyTrack/images/download.svg) ](https://bintray.com/aiyaapp/sdk/AyTrack/_latestVersion) [![ShortVideo](https://api.bintray.com/packages/aiyaapp/sdk/AyShortVideo/images/download.svg) ](https://bintray.com/aiyaapp/sdk/AyShortVideo/_latestVersion)
+[Core![Core](https://api.bintray.com/packages/aiyaapp/sdk/AyCore/images/download.svg) ](https://bintray.com/aiyaapp/sdk/AyCore/_latestVersion)[Gift![Gift](https://api.bintray.com/packages/aiyaapp/sdk/AyGift/images/download.svg) ](https://bintray.com/aiyaapp/sdk/AyGift/_latestVersion)[Beauty![Beauty](https://api.bintray.com/packages/aiyaapp/sdk/AyBeauty/images/download.svg) ](https://bintray.com/aiyaapp/sdk/AyBeauty/_latestVersion)[Track![Track](https://api.bintray.com/packages/aiyaapp/sdk/AyTrack/images/download.svg) ](https://bintray.com/aiyaapp/sdk/AyTrack/_latestVersion) [ShortVideo![ShortVideo](https://api.bintray.com/packages/aiyaapp/sdk/AyShortVideo/images/download.svg) ](https://bintray.com/aiyaapp/sdk/AyShortVideo/_latestVersion)
 
 ## 1. Summary
 AiyaEffectsSDK is a high-performance rendering solution about dynamic stickers and animation effects which based on the independent research and development of face recognition module and it can be used to Android/iOS , two platforms.
