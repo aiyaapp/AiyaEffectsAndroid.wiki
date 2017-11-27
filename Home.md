@@ -5,7 +5,7 @@
 
 <table align="center" >
 <tr>
-<th width="140">库名</th><th width="180">链接</th><th></th>
+<th width="130">库名</th><th width="160">链接</th><th></th>
 </tr>
 <tr><td>核心库</td><td><a href='https://bintray.com/aiyaapp/sdk/AyCore/_latestVersion'><img src='https://api.bintray.com/packages/aiyaapp/sdk/AyCore/images/download.svg'></a></td><td>其他所有库都依赖此库。提供认证接口。</td></tr>
 <tr><td>礼物特效库</td><td><a href='https://bintray.com/aiyaapp/sdk/AyGift/_latestVersion'><img src='https://api.bintray.com/packages/aiyaapp/sdk/AyGift/images/download.svg'></a></td><td>直播礼物特效，脸萌等功能由此库提供。依赖核心库，使用脸萌功能时需要传入人脸追踪库中的AyTracker对象。</td></tr>
