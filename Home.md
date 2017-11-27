@@ -2,10 +2,15 @@
 <a href="http://www.bbtexiao.com/"><img src="https://github.com/doggycoder/AiyaEffectsAndroid/raw/master/doc/summarize2.jpg" border="0" alt="宝宝特效" /></a>
 
 # 宝宝特效 AiyaEffectsSDK Android 使用手册 
-
-| 核心库 | 礼物特效库 | 美颜库 | 人脸追踪库 | 短视频特效库 |
-| --------   | -----:  | :----:  |
-| [![核心库](https://api.bintray.com/packages/aiyaapp/sdk/AyCore/images/download.svg) ](https://bintray.com/aiyaapp/sdk/AyCore/_latestVersion) | [![礼物特效库](https://api.bintray.com/packages/aiyaapp/sdk/AyGift/images/download.svg) ](https://bintray.com/aiyaapp/sdk/AyGift/_latestVersion) | [![美颜库](https://api.bintray.com/packages/aiyaapp/sdk/AyBeauty/images/download.svg) ](https://bintray.com/aiyaapp/sdk/AyBeauty/_latestVersion) | [![人脸追踪库](https://api.bintray.com/packages/aiyaapp/sdk/AyTrack/images/download.svg) ](https://bintray.com/aiyaapp/sdk/AyTrack/_latestVersion) | [![短视频特效库](https://api.bintray.com/packages/aiyaapp/sdk/AyShortVideo/images/download.svg) ](https://bintray.com/aiyaapp/sdk/AyShortVideo/_latestVersion) |
+<table align="center" >
+<tr><td>核心库</td><td>礼物特效库</td><td>美颜库</td><td>人脸追踪库</td><td>短视频特效库</td></tr>
+<tr><td><a href='https://bintray.com/aiyaapp/sdk/AyCore/_latestVersion'><img src='https://api.bintray.com/packages/aiyaapp/sdk/AyCore/images/download.svg'></a></td>
+<td><a href='https://bintray.com/aiyaapp/sdk/AyGift/_latestVersion'><img src='https://api.bintray.com/packages/aiyaapp/sdk/AyGift/images/download.svg'></a></td>
+<td><a href='https://bintray.com/aiyaapp/sdk/AyBeauty/_latestVersion'><img src='https://api.bintray.com/packages/aiyaapp/sdk/AyBeauty/images/download.svg'></a></td>
+<td><a href='https://bintray.com/aiyaapp/sdk/AyTrack/_latestVersion'><img src='https://api.bintray.com/packages/aiyaapp/sdk/AyTrack/images/download.svg'></a></td>
+<td><a href='https://bintray.com/aiyaapp/sdk/AyShortVideo/_latestVersion'><img src='https://api.bintray.com/packages/aiyaapp/sdk/AyShortVideo/images/download.svg'></a></td>
+</tr>
+</table>
 
 ## 1. 概述
 宝宝特效 AiyaEffectsSDK 涵盖Android、iOS两个平台，基于自主研发的人脸识别模块，作为一款动态贴纸和动画特效高效渲染的解决方案。
