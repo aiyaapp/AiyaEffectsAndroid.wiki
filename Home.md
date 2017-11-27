@@ -4,6 +4,7 @@
 # 宝宝特效 AiyaEffectsSDK Android 使用手册 
 
 | 核心库 | 礼物特效库 | 美颜库 | 人脸追踪库 | 短视频特效库 |
+| --------   | -----:  | :----:  |
 | [![核心库](https://api.bintray.com/packages/aiyaapp/sdk/AyCore/images/download.svg) ](https://bintray.com/aiyaapp/sdk/AyCore/_latestVersion) | [![礼物特效库](https://api.bintray.com/packages/aiyaapp/sdk/AyGift/images/download.svg) ](https://bintray.com/aiyaapp/sdk/AyGift/_latestVersion) | [![美颜库](https://api.bintray.com/packages/aiyaapp/sdk/AyBeauty/images/download.svg) ](https://bintray.com/aiyaapp/sdk/AyBeauty/_latestVersion) | [![人脸追踪库](https://api.bintray.com/packages/aiyaapp/sdk/AyTrack/images/download.svg) ](https://bintray.com/aiyaapp/sdk/AyTrack/_latestVersion) | [![短视频特效库](https://api.bintray.com/packages/aiyaapp/sdk/AyShortVideo/images/download.svg) ](https://bintray.com/aiyaapp/sdk/AyShortVideo/_latestVersion) |
 
 ## 1. 概述
