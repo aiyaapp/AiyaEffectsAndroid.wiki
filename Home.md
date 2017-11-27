@@ -5,13 +5,13 @@
 
 <table align="center" >
 <tr>
-<th>库名</th><th>链接</th>
+<th>库名</th><th>链接</th><th></th>
 </tr>
-<tr><td>核心库</td><td><a href='https://bintray.com/aiyaapp/sdk/AyCore/_latestVersion'><img src='https://api.bintray.com/packages/aiyaapp/sdk/AyCore/images/download.svg'></a></td></tr>
-<tr><td>礼物特效库</td><td><a href='https://bintray.com/aiyaapp/sdk/AyGift/_latestVersion'><img src='https://api.bintray.com/packages/aiyaapp/sdk/AyGift/images/download.svg'></a></td></tr>
-<tr><td>美颜库</td><td><a href='https://bintray.com/aiyaapp/sdk/AyBeauty/_latestVersion'><img src='https://api.bintray.com/packages/aiyaapp/sdk/AyBeauty/images/download.svg'></a></td></tr>
-<tr><td>人脸追踪库</td><td><a href='https://bintray.com/aiyaapp/sdk/AyTrack/_latestVersion'><img src='https://api.bintray.com/packages/aiyaapp/sdk/AyTrack/images/download.svg'></a></td></tr>
-<tr><td>短视频特效库</td><td><a href='https://bintray.com/aiyaapp/sdk/AyShortVideo/_latestVersion'><img src='https://api.bintray.com/packages/aiyaapp/sdk/AyShortVideo/images/download.svg'></a></td></tr>
+<tr><td>核心库</td><td><a href='https://bintray.com/aiyaapp/sdk/AyCore/_latestVersion'><img src='https://api.bintray.com/packages/aiyaapp/sdk/AyCore/images/download.svg'></a></td><td>其他所有库都依赖此库。提供认证接口。</td></tr>
+<tr><td>礼物特效库</td><td><a href='https://bintray.com/aiyaapp/sdk/AyGift/_latestVersion'><img src='https://api.bintray.com/packages/aiyaapp/sdk/AyGift/images/download.svg'></a></td><td>直播礼物特效，脸萌等功能由此库提供。依赖核心库，使用脸萌功能时需要传入人脸追踪库中的AyTracker对象。</td></tr>
+<tr><td>美颜库</td><td><a href='https://bintray.com/aiyaapp/sdk/AyBeauty/_latestVersion'><img src='https://api.bintray.com/packages/aiyaapp/sdk/AyBeauty/images/download.svg'></a></td><td>美颜功能由此库提供。依赖于核心库。</td></tr>
+<tr><td>人脸追踪库</td><td><a href='https://bintray.com/aiyaapp/sdk/AyTrack/_latestVersion'><img src='https://api.bintray.com/packages/aiyaapp/sdk/AyTrack/images/download.svg'></a></td><td>提供人脸检测与特征点定位功能。依赖于核心库。</td></tr>
+<tr><td>短视频特效库</td><td><a href='https://bintray.com/aiyaapp/sdk/AyShortVideo/_latestVersion'><img src='https://api.bintray.com/packages/aiyaapp/sdk/AyShortVideo/images/download.svg'></a></td><td>提供短类似于抖音的短视频特效功能。依赖于核心库。</td></tr>
 </table>
 
 ## 1. 概述
