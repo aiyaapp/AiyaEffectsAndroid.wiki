@@ -1,5 +1,12 @@
 
-## Current Version V3.4.0
+## Current Version V4.0.0
+
+## AiyaEffects SDK V4.0.0
+>
+**update**
+- refactoring code , all functions of the modular, currently includes face alignment and face detection , gift effects, short video effects, beauty and other modules.
+- the v4.0.0 version and the later version are not compatible with the previous version of v4.0.0
+
 
 ## AiyaEffects SDK V3.4.0
 >
@@ -73,7 +80,7 @@
 **update**
 - improve the performance of beauty
 
-AiyaCamera SDK V1.2.3
+## AiyaCamera SDK V1.2.3
 >
 **update**
 - optimal preview, improve the frame rate

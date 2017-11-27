@@ -3,13 +3,13 @@
 
 # AiyaEffectsSDK Android User's Guide 
 
-[![](https://jitpack.io/v/aiyaapp/AiyaEffectsAndroid.svg)](https://jitpack.io/#aiyaapp/AiyaEffectsAndroid)
+[![Core](https://api.bintray.com/packages/aiyaapp/sdk/AyCore/images/download.svg) ](https://bintray.com/aiyaapp/sdk/AyCore/_latestVersion)[![Gift](https://api.bintray.com/packages/aiyaapp/sdk/AyGift/images/download.svg) ](https://bintray.com/aiyaapp/sdk/AyGift/_latestVersion)[![Beauty](https://api.bintray.com/packages/aiyaapp/sdk/AyBeauty/images/download.svg) ](https://bintray.com/aiyaapp/sdk/AyBeauty/_latestVersion)[![Track](https://api.bintray.com/packages/aiyaapp/sdk/AyTrack/images/download.svg) ](https://bintray.com/aiyaapp/sdk/AyTrack/_latestVersion) [![ShortVideo](https://api.bintray.com/packages/aiyaapp/sdk/AyShortVideo/images/download.svg) ](https://bintray.com/aiyaapp/sdk/AyShortVideo/_latestVersion)
 
 ## 1. Summary
 AiyaEffectsSDK is a high-performance rendering solution about dynamic stickers and animation effects which based on the independent research and development of face recognition module and it can be used to Android/iOS , two platforms.
 
 ### 1.1 Version Info
-**Current Version：AiyaEffects SDK V3.4.0** [Version History](VersionHistory)
+**Current Version：AiyaEffects SDK V4.0.0** [Version History](VersionHistory)
 
 ### 1.2 Integration Examples
 * [AiyaEffectsSDK with KSVC Demo](https://github.com/aiyaapp/AiyaEffectsWithKSVCAndroid)

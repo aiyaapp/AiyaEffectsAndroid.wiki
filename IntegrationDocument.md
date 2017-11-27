@@ -1,19 +1,5 @@
----
-
-[![](https://jitpack.io/v/aiyaapp/AiyaEffectsAndroid.svg)](https://jitpack.io/#aiyaapp/AiyaEffectsAndroid)[![Download](https://api.bintray.com/packages/doggycoder/maven/AiyaEffectsSDK/images/download.svg)](https://bintray.com/doggycoder/maven/AiyaEffectsSDK/_latestVersion)
-
-[IOS AiyaEffectsSDK](https://github.com/aiyaapp/AiyaEffectsIOS)
-
-[Android AiyaEffectsSDK With KSVC Demo](https://github.com/aiyaapp/AiyaEffectsWithKSVCAndroid)
-
-[Android AiyaEffectsSDK With ZegoLive Demo](https://github.com/aiyaapp/AiyaEffectsWithZegoAndroid)
-
-[IOS AiyaEffectsSDK With KSVC Demo](https://github.com/aiyaapp/AiyaEffectsWithKSVCIOS)
-
-[IOS AiyaEffectsSDK With ZegoLive Demo](https://github.com/aiyaapp/AiyaEffectsWithZegoIOS)
-
 # 1. Version Info
-**current version:AiyaEffects SDK V3.3.0** 	[version history](VersionHistory)
+**current version:AiyaEffects SDK V4.0.0** 	[version history](VersionHistory)
 
 **update**
 - reduce model size
