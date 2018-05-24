@@ -1,5 +1,10 @@
 
-## Current Version V4.0.0
+## Current Version V4.0.7
+
+## AiyaEffects SDK V4.0.7
+>
+**update**
+- fixed bug
 
 ## AiyaEffects SDK V4.0.0
 >
